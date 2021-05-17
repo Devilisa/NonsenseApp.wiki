@@ -1,5 +1,5 @@
 #### Добро пожаловать на Wiki-страницу "Чепухи" для разработчика!
-&nbsp;&nbsp;<https://i.ibb.co/h2jqzhm/IMG-4723.png" width="500">
+&nbsp;&nbsp;<img src="https://i.ibb.co/25hP5Cm/IMG-4724.png" width="500">
 
 ## Содержание
 1. [Графический интерфейс.](#Graphica)
