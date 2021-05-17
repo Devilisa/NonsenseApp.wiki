@@ -1,5 +1,6 @@
 #### Добро пожаловать на Wiki-страницу "Чепухи" для пользователя!
-<img src="https://i.ibb.co/9gvvnvc/IMG-4722.png" width="250">
+&nbsp;&nbsp;<img src="https://i.ibb.co/9gvvnvc/IMG-4722.png" width="500">
+
 ## Содержание
 1. [Установка приложения.](#Setup)
 
