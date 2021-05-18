@@ -65,5 +65,5 @@ class AudioAdapter:
             self.sound.volume = 1
         else:
             self.sound.volume = level
-```
-
+```  
+**Сами звуки были взяты из открытых источников и бесплатных библиотек**
