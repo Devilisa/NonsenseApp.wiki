@@ -36,15 +36,16 @@
 
 Нажимая, на кнопку "Играть" в главном меню вы попадаете в игровое меню. В нашей игре пока доступно только два режима: "классика" и "истории". Изначально открывается кнопка классического режима и его описание, свайпом влево можно выбрать режим "истории", там также представлено его описание.  
 
-<img src="https://sun9-25.userapi.com/impg/2aNzPYiGZ3-0No3zS2u629tDRj5PV4Z6WCi4HA/o5zDc17QUko.jpg?size=374x672&quality=96&sign=b745e2ad758025418cdc5aa93644e1a4&type=album" width="250">&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;<img src="https://sun9-25.userapi.com/impg/2aNzPYiGZ3-0No3zS2u629tDRj5PV4Z6WCi4HA/o5zDc17QUko.jpg?size=374x672&quality=96&sign=b745e2ad758025418cdc5aa93644e1a4&type=album" width="250">&nbsp;&nbsp;&nbsp;&nbsp;
 
 Нажимая, например, на режим "Истории" игрок попадает на меню с выбором "приключения"
 
-<img src="https://sun9-60.userapi.com/impg/Gm3YovJm-vxkchMdLzrmUoG99-8MuwvM5WMySQ/wJh9d87srdg.jpg?size=376x671&quality=96&sign=2f002dce1c354198ed9caf042166d63b&type=album" width="250">&nbsp;&nbsp;&nbsp;&nbsp; 
+&nbsp;<img src="https://sun9-60.userapi.com/impg/Gm3YovJm-vxkchMdLzrmUoG99-8MuwvM5WMySQ/wJh9d87srdg.jpg?size=376x671&quality=96&sign=2f002dce1c354198ed9caf042166d63b&type=album" width="250">&nbsp;&nbsp;&nbsp;&nbsp; 
  
-Выбрав один из режимов, вы попадается на страницу с вводом имен никнеймов. Изначально игроки подписаны "Игрок1", "Игрок2" и т.д.. Вы можете оставить их без изменений. Снизу есть цифры
+Выбрав один из режимов, вы попадается на страницу с вводом количества игроков. Далее следующий экран: выбор никнеймов. Изначально игроки подписаны "Игрок1", "Игрок2" и т.д.. Вы можете оставить их без изменений. Снизу есть цифры, с помощью них можно переключиться на следующую страницу с игроками (если игроков больше 4)
 
-<img src="https://sun9-5.userapi.com/impg/xmBpu4G2gbkNgSwSFpRate9tiVkz897-_sGV2g/5LjjIGbArg0.jpg?size=379x667&quality=96&sign=11c93797247d620cf411ba20a4704f71&type=album" width="250">&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;<img src="https://sun9-61.userapi.com/impg/b8uJ_6bkJhN7XqMzW9UZnB2S3umBu2znZDg1tg/ahft7Vt061s.jpg?size=465x827&quality=96&sign=dde52d794a571dfe661aefd46a946d38&type=album" width="250">&nbsp;&nbsp;&nbsp;
+&nbsp;<img src="https://sun9-5.userapi.com/impg/xmBpu4G2gbkNgSwSFpRate9tiVkz897-_sGV2g/5LjjIGbArg0.jpg?size=379x667&quality=96&sign=11c93797247d620cf411ba20a4704f71&type=album" width="250">&nbsp;&nbsp;&nbsp;&nbsp;
 
 После ввода имен игроков, нажав на кнопку "принять", начинается сама игра. На экране появляется никнейм игрока, который "ходит", и поле для ввода кнопки. Вам остается ввести ответ и принять его, после чего ход перейдет к следующему игроку.
 
